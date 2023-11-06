@@ -37,3 +37,5 @@
 - Fusion 360
 ### Разработка печатных плат
 - EasyEDA
+### SCADA
+- Rapid SCADA
