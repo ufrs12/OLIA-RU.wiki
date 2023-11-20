@@ -8,7 +8,8 @@
 
 `cd OpenPLC_v3`
 
-`./install.sh linux`  
+`./install.sh linux`
+  
 В браузере пишем:  
 `http://localhost:8080/`
  
