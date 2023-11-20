@@ -1,1 +1,1 @@
-[Ссылка на скачивание](https://ubuntu.com/download/server)
+[Ссылка на скачивание образа](https://ubuntu.com/download/server)
