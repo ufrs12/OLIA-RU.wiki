@@ -10,3 +10,6 @@
 `sudo systemctl status vsftpd`  - проверяем  
 `sudo systemctl enable vsftpd`  - добавляем в атозагрузку  
  
+Настройка FTP  
+`sudo cp /etc/vsftpd.conf /etc/vsftpd.conf.original` - делаем резервную копию файла конфигурации  
+`sudo nano /etc/vsftpd.conf` - открываем файл конфигурации
