@@ -20,9 +20,9 @@
 * [Установка на VirtualBox](https://github.com/ufrs12/OLIA-RU/wiki/Ubuntu-Sevrer-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BD%D0%B0-VirtualBox)
 #### Debian 12
 ### OpenPLC Runtime
-#### Windows
-* [Установка](https://github.com/ufrs12/OLIA-RU/wiki/OpenPLC-Runtime-Windows-10-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0)
+#### Установка
+* [Windows](https://github.com/ufrs12/OLIA-RU/wiki/OpenPLC-Runtime-Windows-10-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0)
 #### Debian 12
-* [Установка](https://github.com/ufrs12/OLIA-RU/wiki/OpenPLC-Runtime-Debian-12)
+* [Linux](https://github.com/ufrs12/OLIA-RU/wiki/OpenPLC-Runtime-Debian-12)
 #### ATmega328p
 * [Modbus RTU](https://github.com/ufrs12/OLIA-RU/wiki/OpenPLC-ATmega328P-Modbus-RTU)
