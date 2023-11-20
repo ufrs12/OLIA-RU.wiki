@@ -11,7 +11,8 @@
 `./install.sh linux` 
 
 ## Установка
-Запуск:
+Запуск:  
 `sudo systemctl start openplc`  
+
 Проверка:  
 `sudo systemctl status openplc`
