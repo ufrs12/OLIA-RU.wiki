@@ -8,7 +8,9 @@
 
 `cd OpenPLC_v3`
 
-`./install.sh linux`
+`./install.sh linux`  
+В браузере пишем:  
+`http://localhost:8080/`
  
 ## Настройки
 * Если ставили в VirtualBox, то в сети NAT пробрасываем порты 8080 на 8080, имя правила OpenPLC
