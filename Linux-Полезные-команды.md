@@ -1,1 +1,2 @@
-`sudo poweroff` - выключение
+`sudo poweroff`   - выключение  
+`sudo reboot now` - перезагрузка
