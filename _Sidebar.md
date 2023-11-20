@@ -18,3 +18,5 @@
 ### OpenPLC
 #### ATmega328p
 * [Modbus RTU](https://github.com/ufrs12/OLIA-RU/wiki/OpenPLC-ATmega328P-Modbus-RTU)
+#### Debian 12
+
