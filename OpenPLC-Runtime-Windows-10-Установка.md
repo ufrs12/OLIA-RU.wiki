@@ -1,0 +1,1 @@
+[Инструкция по установке с официального сайта](https://autonomylogic.com/docs/installing-openplc-runtime-on-windows/)
