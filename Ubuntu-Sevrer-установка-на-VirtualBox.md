@@ -1,1 +1,4 @@
-[Ссылка на скачивание образа](https://ubuntu.com/download/server)
+
+Устанавливаем
+* [Ссылка на скачивание образа](https://ubuntu.com/download/server)
+* При установке ставим флаг установить OpenSSH
