@@ -5,3 +5,12 @@
 
 `sudo apt install aspnetcore-runtime-6.0` - устанавливаем ASP.NET CORE 6.0  
 `sudo dpkg -i rapidscada_6.1.5-1_all.deb` - устанавливаем RapidSCADA
+`sudo mkdir /var/log/scada` - папка для логов  
+`sudo nano /etc/fstab` - заходим в файл  
+"tmpfs /var/log/scada tmpfs defaults,noatime,size=100m 0 0" - добавляем без кавычек  
+`sudo apt update` - обновляем apt  
+`sudo apt install nginx` - устанавливаем nginx  
+
+Меняем файл в /etc/nginx/sites-available/default на тот, который распаковался из архива дистрибутива в папку nginx  
+
+`sudo nano /etc/nginx/sites-available/default` - правим если надо файл
