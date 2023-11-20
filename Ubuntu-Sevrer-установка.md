@@ -1,0 +1,1 @@
+[Ссылка на скачивание](https://ubuntu.com/download/server)
