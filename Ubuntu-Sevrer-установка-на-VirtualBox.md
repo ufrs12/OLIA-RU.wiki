@@ -7,6 +7,9 @@
 `ssh USERNAME@localhost`
 * `sudo apt update`
 * `sudo apt upgrade`
+
+### Установка net-tools
+`sudo apt -y install mc`
 ### Установка net-tools
 * `sudo apt install net-tools`
   
