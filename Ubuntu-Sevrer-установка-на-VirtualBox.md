@@ -8,8 +8,9 @@
 * `sudo apt update`
 * `sudo apt upgrade`
 
-### Установка net-tools
+### Установка Midnight Commander
 `sudo apt -y install mc`
+
 ### Установка net-tools
 * `sudo apt install net-tools`
   
