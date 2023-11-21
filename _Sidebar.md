@@ -16,7 +16,7 @@
 * [Контур ИТП](https://github.com/ufrs12/OLIA-RU/wiki/%D0%9A%D0%BE%D0%BD%D1%82%D1%83%D1%80-%D0%98%D0%A2%D0%9F)
 
 ### Orange Pi 3 LTS
-[Информация](https://github.com/ufrs12/OLIA-RU/wiki/Orange-Pi-3-LTS)
+* [Информация](https://github.com/ufrs12/OLIA-RU/wiki/Orange-Pi-3-LTS)
 
 
 ## Лирика
