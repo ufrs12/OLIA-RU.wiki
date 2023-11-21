@@ -1,0 +1,1 @@
+[Описание с официального сайта](http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/orange-pi-3-LTS.html)
