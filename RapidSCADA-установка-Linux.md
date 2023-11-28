@@ -1,5 +1,5 @@
 Скачиваем дистрибутив c [официального сайта](https://rapidscada.ru/)  
-`wget https://rapidscada.ru/download/rapidscada_6.1.5_linux_ru.zip`  
+`wget https://rapidscada.ru/download/rapidscada_6.1.5_linux_ru.zip` (версия может отличаться)  
 `sudo apt install unzip` - устанавливаем распаковщик  
 `unzip rapidscada_6.1.5_linux_ru.zip` - распаковываем архив (версия может отличаться)
 
