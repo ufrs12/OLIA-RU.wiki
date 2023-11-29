@@ -17,6 +17,8 @@
 * `sudo ufw allow 502` - открываем порт ModbusTCP
 * Если ставили в VirtualBox, то в сети NAT пробрасываем порты 8080 на 8080, имя правила OpenPLC
 
+`sudo gpasswd --add alexey dialout`
+
 ## Запуск
 Запуск:  
 `sudo systemctl start openplc`  
