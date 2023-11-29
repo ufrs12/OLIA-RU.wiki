@@ -3,6 +3,7 @@
 
 ### Настройка UART
 `sudo apt-get install minicom`  
+`minicom -s`
 
 Для проверки замыкаем перемычкой RX и TX.  
 `gpio serial /dev/ttyS3` - вводим команду  
