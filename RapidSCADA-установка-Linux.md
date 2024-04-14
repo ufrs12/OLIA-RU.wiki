@@ -10,7 +10,7 @@
 `sudo dpkg -i rapidscada_6.1.5-1_all.deb`  
 6. Создаем папку для логов  
 `sudo mkdir /var/log/scada`  
-7. Заходим в файл
+7. Заходим в файл  
 `sudo nano /etc/fstab`  
  Добавляем в него строку кавычек  
 "tmpfs /var/log/scada tmpfs defaults,noatime,size=100m 0 0" 
