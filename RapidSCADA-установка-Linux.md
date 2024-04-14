@@ -18,9 +18,8 @@
 `sudo apt update`  
 И устанавливаем nginx  
 `sudo apt install nginx`  
-9. 
-`sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/nginx-selfsigned.key -out /etc/ssl/certs/nginx-selfsigned.crt` 
-
-Меняем файл в /etc/nginx/sites-available/default на тот, который распаковался из архива дистрибутива в папку nginx  
-
-`sudo nano /etc/nginx/sites-available/default` - правим если надо файл
+9. Ставим сертификат  
+`sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/nginx-selfsigned.key -out /etc/ssl/certs/nginx-selfsigned.crt`  
+10. Меняем файл в `/etc/nginx/sites-available/default` на тот, который распаковался из архива дистрибутива в папку nginx  
+Правим его если надо...  
+`sudo nano /etc/nginx/sites-available/default` 
