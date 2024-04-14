@@ -15,7 +15,7 @@
  Добавляем в него строку кавычек  
 "tmpfs /var/log/scada tmpfs defaults,noatime,size=100m 0 0" 
 8. Обновляем apt  
-`sudo apt update`
+`sudo apt update`  
 И устанавливаем nginx  
 `sudo apt install nginx`  
 9. 
